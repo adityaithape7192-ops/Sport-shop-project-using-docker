@@ -5,6 +5,6 @@ app.get("/", (req,res)=>{
     res.send("Sports Shop Backend Running");
 });
 
-app.listen(5000, ()=>{
+app.listen(2000, ()=>{
     console.log("Server running on port 5000");
 });
